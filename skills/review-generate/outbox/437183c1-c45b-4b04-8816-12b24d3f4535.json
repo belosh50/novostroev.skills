@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "reviews": [
+    {
+      "id": "437183c1-c45b-4b04-8816-12b24d3f4535",
+      "object": {
+        "name": "Клубный дом «Ambassador Golf Club Residence (На ул. Довженко, вл. 4)»",
+        "url": "https://novostroev.ru/novostroyki/moskva/zao/ramenki/na-ulitse-dovzhenko/",
+        "iblock_code": "new_buildings",
+        "element_id": null
+      },
+      "author": "Людмила Аллямова",
+      "text": "Смотрю на это место из окна. Мне здесь очень нравится.",
+      "stars": 5,
+      "dignity": null,
+      "fault": null
+    }
+  ]
+}
