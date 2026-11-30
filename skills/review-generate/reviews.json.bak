@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "reviews": [
+    {
+      "object": {
+        "name": "ЖК «ЗИЛАРТ»",
+        "url": "https://novostroev.ru/novostroyki/moskva/uao/danilovskiy/zilart/",
+        "iblock_code": "new_buildings",
+        "element_id": 917
+      },
+      "text": "Мы купили студию площадью 24,8 м². Через десять дней узнали, что по обмерам она на 0,9 м² меньше. Меня особенно возмутило, что технический план был готов ещё до покупки. В мае мы отправили застройщику претензию о возврате денег заказным письмом. Потом пришлось ехать из Петербурга в московский офис и вручать её лично. К 18 июня мы всё ещё ждали ответа.",
+      "stars": null,
+      "dignity": null,
+      "fault": null,
+      "id": "d8873b1d-2d62-4deb-82d4-e65a059a3c4e",
+      "author": "Оксана"
+    },
+    {
+      "id": "74d99366-3dbf-487c-9cb8-a92e0bcbf7d8",
+      "object": {
+        "element_id": null,
+        "name": "Крылатская 33",
+        "url": "https://dev.novostroev.ru/novostroyki/moskva/zao/krylatskoe/krylatskaya-33/",
+        "iblock_code": "new_buildings"
+      },
+      "author": "Наталья Себерина",
+      "text": "Я долго не могла решить, какую квартиру взять. В итоге выбрала здесь десятый этаж. Теперь жду и надеюсь, что дальше всё пройдёт спокойно.",
+      "dignity": "Планировки, условия покупки, расположение и двор.",
+      "fault": null,
+      "stars": null
+    },
+    {
+      "author": "Михаил",
+      "text": "Сравнивал с «Островом». Инфраструктура у обоих проектов интересная, но там, по моим прикидкам, вокруг ещё лет семь будет идти стройка.",
+      "dignity": null,
+      "fault": null,
+      "stars": null,
+      "object": {
+        "name": "Крылатская 33",
+        "url": "https://dev.novostroev.ru/novostroyki/moskva/zao/krylatskoe/krylatskaya-33/",
+        "iblock_code": "new_buildings",
+        "element_id": null
+      },
+      "id": "3d1e0ed2-c97b-4162-b7e2-2463a053dc4b"
+    },
+    {
+      "author": "Ирина",
+      "text": "Мне удобно пользоваться синей веткой метро, а от дома до станции идти недалеко. Нравится и сам район: зелёных мест здесь много.",
+      "dignity": "Транспорт и экология.",
+      "fault": null,
+      "stars": null,
+      "object": {
+        "name": "Крылатская 33",
+        "url": "https://dev.novostroev.ru/novostroyki/moskva/zao/krylatskoe/krylatskaya-33/",
+        "iblock_code": "new_buildings",
+        "element_id": null
+      },
+      "id": "dda1b8c0-0ba0-4a4e-9455-3f391908d7f2"
+    },
+    {
+      "author": "Ангелина В.",
+      "text": "Мы выбирали именно Крылатское. Мне нравится, как дом смотрится среди зелени. Квартир на выбор немного, цены высокие, хотя для такого места я понимаю почему.",
+      "dignity": null,
+      "fault": null,
+      "stars": null,
+      "object": {
+        "name": "Крылатская 33",
+        "url": "https://dev.novostroev.ru/novostroyki/moskva/zao/krylatskoe/krylatskaya-33/",
+        "iblock_code": "new_buildings",
+        "element_id": null
+      },
+      "id": "91a6a762-4eed-499f-b562-639bb662492a"
+    },
+    {
+      "author": "Анастасия П.",
+      "text": "Я смотрела несколько комплексов. Здесь могу ездить на метро в центр, да и за город выбираться удобно. Из того, что задумано во дворе, мне особенно понравилось, что машины будут под землёй, а для детей предусмотрен сад.",
+      "dignity": "Расположение, транспорт, двор и подземная парковка.",
+      "fault": null,
+      "stars": null,
+      "object": {
+        "name": "Крылатская 33",
+        "url": "https://dev.novostroev.ru/novostroyki/moskva/zao/krylatskoe/krylatskaya-33/",
+        "iblock_code": "new_buildings",
+        "element_id": null
+      },
+      "id": "9711dc9d-8f6a-4ee3-9354-1480b635dd28"
+    },
+    {
+      "author": "Марина Воронцова",
+      "text": "Я рассматриваю этот вариант как вложение. Для меня в плюс готовая отделка от бюро Александры Федоровой. Ещё обратила внимание на зарядки для электромобилей в паркинге. До метро, по моей оценке, меньше двадцати минут пешком.",
+      "dignity": "Транспорт, планировки, варианты покупки, фасад, двор и расположение.",
+      "fault": null,
+      "stars": null,
+      "object": {
+        "name": "Крылатская 33",
+        "url": "https://dev.novostroev.ru/novostroyki/moskva/zao/krylatskoe/krylatskaya-33/",
+        "iblock_code": "new_buildings",
+        "element_id": null
+      },
+      "id": "d2278b03-efca-4361-8d42-6913c62a93df"
+    },
+    {
+      "author": "Алёна",
+      "text": "Мы сразу попросили менеджера показывать варианты с окнами на парк. За такой вид пришлось немного доплатить, но для нас он того стоил. Договор долевого участия уже оформили.",
+      "dignity": null,
+      "fault": null,
+      "stars": null,
+      "object": {
+        "name": "ЭвоПарк Сокольники",
+        "url": "https://dev.novostroev.ru/novostroyki/moskva/vao/preobrazhenskoe/evopark-sokolniki/",
+        "iblock_code": "new_buildings",
+        "element_id": null
+      },
+      "id": "38d4e60f-dc87-4108-8719-5b4f9bf401d0"
+    },
+    {
+      "author": "Елена Соболева",
+      "text": "Мне подходила рассрочка до мая 2026 года: можно было повременить с ипотекой. Из общих помещений запомнились комната для мам с детьми и место, где после прогулки можно вымыть собаке лапы.",
+      "dignity": "Планировки, варианты покупки, фасад и двор.",
+      "fault": null,
+      "stars": null,
+      "object": {
+        "name": "ЭвоПарк Сокольники",
+        "url": "https://dev.novostroev.ru/novostroyki/moskva/vao/preobrazhenskoe/evopark-sokolniki/",
+        "iblock_code": "new_buildings",
+        "element_id": null
+      },
+      "id": "7139e76d-00c3-40fb-8f42-b957d95c1b03"
+    },
+    {
+      "author": "Евгений",
+      "text": "Жене хочется жить у парка, а я смотрел, насколько удобно отсюда выезжать на машине. Здесь нам обоим подходит расположение. Правда, по деньгам выходит чуть больше, чем мы закладывали.",
+      "dignity": null,
+      "fault": null,
+      "stars": null,
+      "object": {
+        "name": "ЭвоПарк Сокольники",
+        "url": "https://dev.novostroev.ru/novostroyki/moskva/vao/preobrazhenskoe/evopark-sokolniki/",
+        "iblock_code": "new_buildings",
+        "element_id": null
+      },
+      "id": "312a47ce-58d8-4121-a499-0d5270f403d2"
+    },
+    {
+      "author": "Михаил",
+      "text": "Мне понравилось, что апартаментами можно будет управлять через систему умного дома. Я уже пользовался такой системой и знаю, что мне с ней удобно.",
+      "dignity": null,
+      "fault": null,
+      "stars": null,
+      "object": {
+        "name": "ЭвоПарк Сокольники",
+        "url": "https://dev.novostroev.ru/novostroyki/moskva/vao/preobrazhenskoe/evopark-sokolniki/",
+        "iblock_code": "new_buildings",
+        "element_id": null
+      },
+      "id": "1601db2c-2160-42b9-870a-4adc9cc897ac"
+    },
+    {
+      "author": "Ирина",
+      "text": "На встрече менеджер подробно рассказала мне о доме и о том, как собираются устроить двор. Мне близок такой небольшой формат. После разговора я ещё прошлась по соседним улицам, и район мне понравился.",
+      "dignity": null,
+      "fault": null,
+      "stars": null,
+      "object": {
+        "name": "ЭвоПарк Сокольники",
+        "url": "https://dev.novostroev.ru/novostroyki/moskva/vao/preobrazhenskoe/evopark-sokolniki/",
+        "iblock_code": "new_buildings",
+        "element_id": null
+      },
+      "id": "ae337e83-871f-4cb3-ab55-c38a370b05cd"
+    },
+    {
+      "author": "Анжела",
+      "text": "У меня ребёнок в третьем классе, поэтому я смотрела, далеко ли ходить в школу. В районе есть школа примерно в десяти минутах от дома. Этого нам оказалось достаточно, когда решали покупать квартиру.",
+      "dignity": null,
+      "fault": null,
+      "stars": null,
+      "object": {
+        "name": "SHIFT",
+        "url": "https://dev.novostroev.ru/novostroyki/moskva/uao/donskoy/shift-shift/",
+        "iblock_code": "new_buildings",
+        "element_id": null
+      },
+      "id": "f9785d0b-dd7c-4ce9-aaeb-7c12f33b83a4"
+    },
+    {
+      "author": "Ярослав",
+      "text": "Мы купили здесь квартиру, а потом я из любопытства открыл планы пентхаусов. Удивили и метраж, и то, что на этаже их всего два. Получается, у каждого только один сосед по площадке.",
+      "dignity": null,
+      "fault": null,
+      "stars": null,
+      "object": {
+        "name": "SHIFT",
+        "url": "https://dev.novostroev.ru/novostroyki/moskva/uao/donskoy/shift-shift/",
+        "iblock_code": "new_buildings",
+        "element_id": null
+      },
+      "id": "c375e6eb-63dc-4c1e-8745-d739b4bf365a"
+    },
+    {
+      "author": "Миша",
+      "text": "Мы остановились на SHIFT из-за конкретной планировки. Хотелось просторных комнат и двух ванных, и здесь такой вариант нашёлся. Двор и подземная парковка тоже устроили.",
+      "dignity": null,
+      "fault": null,
+      "stars": null,
+      "object": {
+        "name": "SHIFT",
+        "url": "https://dev.novostroev.ru/novostroyki/moskva/uao/donskoy/shift-shift/",
+        "iblock_code": "new_buildings",
+        "element_id": null
+      },
+      "id": "82dd75ee-253b-4a07-bb47-a7540b8fe5c4"
+    },
+    {
+      "author": "Иван Степнов",
+      "text": "Сначала я отказался: квартира нравилась, но стоила больше, чем я рассчитывал. Вернулся к покупке, когда предложили рассрочку без процентов. По моим расчётам, за отведённый срок успею выплатить всю сумму.",
+      "dignity": null,
+      "fault": null,
+      "stars": null,
+      "object": {
+        "name": "SHIFT",
+        "url": "https://dev.novostroev.ru/novostroyki/moskva/uao/donskoy/shift-shift/",
+        "iblock_code": "new_buildings",
+        "element_id": null
+      },
+      "id": "03534788-c9b2-4303-b402-f645759aa0cc"
+    },
+    {
+      "author": "Евгений",
+      "text": "Пока присматриваемся. Район нам подходит, планировки тоже понравились. Но я бы сразу закладывал в бюджет место в паркинге: около дома свободных мест для машины мало.",
+      "dignity": null,
+      "fault": null,
+      "stars": null,
+      "object": {
+        "name": "SHIFT",
+        "url": "https://dev.novostroev.ru/novostroyki/moskva/uao/donskoy/shift-shift/",
+        "iblock_code": "new_buildings",
+        "element_id": null
+      },
+      "id": "1452d125-a449-4c28-9357-0b7112836519"
+    }
+  ]
+}
