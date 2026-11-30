@@ -2,20 +2,6 @@
   "schema_version": 1,
   "reviews": [
     {
-      "id": "fa25948c-28e7-4847-93c2-a065a9a66c61",
-      "object": {
-        "name": "Авторский дом «Гала»",
-        "url": "https://novostroev.ru/novostroyki/moskva/zao/ramenki/gala/",
-        "iblock_code": "new_buildings",
-        "element_id": null
-      },
-      "author": "Татьяна",
-      "text": "Вижу, что в районе сейчас строят много жилых комплексов. Думаю, к сдаче «Галы» найти место в садике или школе будет ещё сложнее, а дороги станут ещё загруженнее.",
-      "stars": 3,
-      "dignity": null,
-      "fault": null
-    },
-    {
       "id": "32d2af1c-33f1-4cf9-9be1-de11c17ec374",
       "object": {
         "name": "Клубный дом «Ambassador Golf Club Residence (На ул. Довженко, вл. 4)»",
