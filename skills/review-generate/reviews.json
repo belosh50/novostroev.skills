@@ -14,6 +14,20 @@
       "stars": 3,
       "dignity": null,
       "fault": null
+    },
+    {
+      "id": "32d2af1c-33f1-4cf9-9be1-de11c17ec374",
+      "object": {
+        "name": "Клубный дом «Ambassador Golf Club Residence (На ул. Довженко, вл. 4)»",
+        "url": "https://novostroev.ru/novostroyki/moskva/zao/ramenki/na-ulitse-dovzhenko/",
+        "iblock_code": "new_buildings",
+        "element_id": null
+      },
+      "author": "Дмитрий Орешков",
+      "text": "Мне очень понравился вид на гольф-клуб. И в ресторане при клубе, на мой вкус, отлично готовят.",
+      "stars": 4,
+      "dignity": null,
+      "fault": null
     }
   ]
 }
