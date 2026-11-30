@@ -1,0 +1,14 @@
+[Unit]
+Description=Import committed Novostroev review packets
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=www-root
+Group=www-root
+StateDirectory=novostroev-review-outbox
+StateDirectoryMode=0700
+Environment=GIT_TERMINAL_PROMPT=0
+UMask=0077
+NoNewPrivileges=yes
+ExecStart=/usr/bin/python3 /usr/local/libexec/novostroev-review-outbox.py
