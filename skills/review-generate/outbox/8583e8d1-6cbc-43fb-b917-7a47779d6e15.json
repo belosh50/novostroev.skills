@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "reviews": [
+    {
+      "id": "8583e8d1-6cbc-43fb-b917-7a47779d6e15",
+      "object": {
+        "name": "Жилой квартал «Новое Медведково»",
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/mytishchi-go/mytishchi/novoe-medvedkovo/",
+        "iblock_code": "new_buildings",
+        "element_id": null
+      },
+      "author": "Larisa",
+      "text": "Я думала, с новым паркингом всё затянется, поэтому приятно удивилась, когда его уже открыли. В целом квартал мне нравится: здесь постепенно всё открывается и живёт много молодых семей.",
+      "stars": 4,
+      "dignity": null,
+      "fault": null
+    }
+  ]
+}
