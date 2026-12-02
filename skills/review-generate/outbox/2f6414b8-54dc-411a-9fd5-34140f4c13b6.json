@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "reviews": [
+    {
+      "id": "2f6414b8-54dc-411a-9fd5-34140f4c13b6",
+      "object": {
+        "name": "ЖК «Кашинцево»",
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/shchyelkovskiy-rn/biokombinata/kashintsevo/",
+        "iblock_code": "new_buildings",
+        "element_id": null
+      },
+      "author": "Лина",
+      "text": "Мы выбрали «Кашинцево» из-за окружения. Рядом река и сосновый бор, воздух чистый. Нам понравились планировки и то, что в комнатах светло. До садика, школы и поликлиники в посёлке Биокомбината можно без проблем дойти пешком.",
+      "stars": 5,
+      "dignity": "Природа и чистый воздух, планировки, светлые комнаты, садик, школа и поликлиника в пешей доступности.",
+      "fault": null
+    }
+  ]
+}
