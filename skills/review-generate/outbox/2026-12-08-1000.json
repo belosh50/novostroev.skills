@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "reviews": [
+    {
+      "id": "e6419265-319f-4d99-88be-ee1c510affee",
+      "object": {
+        "name": "Символ",
+        "url": "https://novostroev.ru/novostroyki/moskva/uvao/lefortovo/simvol/",
+        "element_id": null,
+        "iblock_code": "new_buildings"
+      },
+      "author": "Майя",
+      "text": "Я уже несколько лет живу в соседнем квартале и сама вижу, как меняется район. Для повседневной жизни здесь уже всё есть. Поэтому, когда решила вложиться в недвижимость, взяла студию в доходном доме «Символа». Рассчитываю, что найти жильцов будет легко. По условиям проекта со сдачей студии мне ещё и управляющая компания должна помочь.",
+      "stars": 5,
+      "dignity": null,
+      "fault": null
+    },
+    {
+      "id": "72a192d2-0920-4d5b-ad3b-71d3acae84ec",
+      "object": {
+        "name": "УЛЬТИМА Сити",
+        "url": "https://novostroev.ru/novostroyki/moskva/uvao/pechatniki/ultimasity/",
+        "element_id": null,
+        "iblock_code": "new_buildings"
+      },
+      "author": "Михаил",
+      "text": "Мне место понравилось прежде всего тем, что отсюда можно будет по-разному добираться в центр. На машине до Третьего кольца, по моим прикидкам, минут семь. А когда откроют метро, до станции от дома будет меньше ста метров. Ещё мне нравится, что появится возможность ездить по реке.",
+      "stars": 5,
+      "dignity": null,
+      "fault": null
+    },
+    {
+      "id": "01901180-2b78-4ee8-adb9-1dfda5f9ab8d",
+      "object": {
+        "name": "Emotion",
+        "url": "https://novostroev.ru/novostroyki/moskva/szao/khoroshyevo-mnyevniki/emotion/",
+        "element_id": null,
+        "iblock_code": "new_buildings"
+      },
+      "author": "Оксана",
+      "text": "Поначалу я присматривалась к Emotion из-за расположения. А когда стала разбираться, что будет в самом комплексе, обратила внимание на спа и открытый бассейн. После работы мне куда приятнее было бы поплавать рядом с домом, чем зайти в очередную кофейню на первом этаже. Это и склонило меня к выбору Emotion.",
+      "stars": 5,
+      "dignity": null,
+      "fault": null
+    }
+  ]
+}
