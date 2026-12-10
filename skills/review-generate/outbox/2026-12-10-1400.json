@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "reviews": [
+    {
+      "id": "0f1b6781-b148-4edd-a3ce-fc4c4256e4dc",
+      "object": {
+        "name": "Символ",
+        "url": "https://novostroev.ru/novostroyki/moskva/uvao/lefortovo/simvol/",
+        "element_id": null,
+        "iblock_code": "new_buildings"
+      },
+      "author": "Евгения",
+      "text": "Мне удобно, что садик находится в соседнем доме. Он платный, но детей в группе немного, и мне от этого спокойнее. В том же здании есть бассейн, куда пускают и взрослых, и малышей. Мы любим заходить туда после садика.",
+      "stars": 4,
+      "dignity": null,
+      "fault": null
+    },
+    {
+      "id": "0622ecd0-bfd3-47f2-9bd6-9edb3a0b9145",
+      "object": {
+        "name": "УЛЬТИМА Сити",
+        "url": "https://novostroev.ru/novostroyki/moskva/uvao/pechatniki/ultimasity/",
+        "element_id": null,
+        "iblock_code": "new_buildings"
+      },
+      "author": "Олеся",
+      "text": "Мы посмотрели, какие есть варианты оплаты квартиры в «УЛЬТИМА Сити», и сравнили условия каждого. Нам больше всего подошла ипотека на год: проценты там совсем небольшие. Её в итоге и выбрали.",
+      "stars": 4,
+      "dignity": null,
+      "fault": null
+    },
+    {
+      "id": "0b3805b2-7fd3-414d-b9a1-01a1ff2001f3",
+      "object": {
+        "name": "Emotion",
+        "url": "https://novostroev.ru/novostroyki/moskva/szao/khoroshyevo-mnyevniki/emotion/",
+        "element_id": null,
+        "iblock_code": "new_buildings"
+      },
+      "author": "Эдуард",
+      "text": "При оформлении ипотеки у нас возникли сложности. Менеджеры предложили рассрочку, и, когда мы сравнили условия, она оказалась для нас даже выгоднее. Апартаменты небольшие, но места в них хватает. Особенно меня порадовали панорамные окна: для моей оранжереи важно, сколько света попадает внутрь.",
+      "stars": 5,
+      "dignity": null,
+      "fault": null
+    }
+  ]
+}
