@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "reviews": [
+    {
+      "id": "92560cb9-08f2-49c9-99f7-bbc949a9e061",
+      "object": {
+        "name": "Символ",
+        "url": "https://novostroev.ru/novostroyki/moskva/uvao/lefortovo/simvol/",
+        "element_id": null,
+        "iblock_code": "new_buildings"
+      },
+      "author": "Марго",
+      "text": "Мой сын живёт в «Символе» и учится в МТУСИ. До одного корпуса он минут за пятнадцать доходит пешком. Когда занятия в другом корпусе, ездит на метро. В этом смысле ему с расположением повезло: станция рядом с домом.",
+      "stars": 4,
+      "dignity": null,
+      "fault": null
+    },
+    {
+      "id": "0520fa8b-228f-4cec-affb-7cd1e1cee298",
+      "object": {
+        "name": "УЛЬТИМА Сити",
+        "url": "https://novostroev.ru/novostroyki/moskva/uvao/pechatniki/ultimasity/",
+        "element_id": null,
+        "iblock_code": "new_buildings"
+      },
+      "author": "Глеб",
+      "text": "Я присмотрел квартиру наверху из-за собственной террасы. Хочу выходить из дома на террасу с видом на Москву-реку. Понимаю, что такая планировка обойдётся дорого, но именно в такой квартире я хочу жить, поэтому решил брать.",
+      "stars": 5,
+      "dignity": null,
+      "fault": null
+    },
+    {
+      "id": "c72d07c1-a333-44f5-84cc-a34d1c16cc11",
+      "object": {
+        "name": "Emotion",
+        "url": "https://novostroev.ru/novostroyki/moskva/szao/khoroshyevo-mnyevniki/emotion/",
+        "element_id": null,
+        "iblock_code": "new_buildings"
+      },
+      "author": "Алёна",
+      "text": "Когда смотрю на изображения «Эмоушен», почему-то вспоминаю панельные дома, в которых мы выросли. Возможно, поэтому эти здания вызывают у меня такое тёплое чувство. При этом на картинках они выглядят вполне современно.",
+      "stars": 5,
+      "dignity": null,
+      "fault": null
+    }
+  ]
+}
