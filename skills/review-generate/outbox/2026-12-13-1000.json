@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "reviews": [
+    {
+      "id": "9ee1f759-3852-4aaa-9f60-8ecdf52ea440",
+      "object": {
+        "name": "Символ",
+        "url": "https://novostroev.ru/novostroyki/moskva/uvao/lefortovo/simvol/",
+        "element_id": null,
+        "iblock_code": "new_buildings"
+      },
+      "author": "Руслан",
+      "text": "Раньше я сразу исключал из поиска кварталы, где дома стоят так плотно. В «Символе» поменял мнение. Мне оказалось удобно, что и садик, и магазины, и парк рядом с домом. Кстати, все, кто приезжает к нам в гости, потом отдельно хвалят парк.",
+      "stars": 4,
+      "dignity": null,
+      "fault": null
+    },
+    {
+      "id": "fdd99bea-bcf6-4e2d-877a-1672dd41dff2",
+      "object": {
+        "name": "УЛЬТИМА Сити",
+        "url": "https://novostroev.ru/novostroyki/moskva/uvao/pechatniki/ultimasity/",
+        "element_id": null,
+        "iblock_code": "new_buildings"
+      },
+      "author": "Дмитрий",
+      "text": "Я выбрал «УЛЬТИМА Сити» во многом из-за того, каким представляю Южный порт лет через пять. Думаю, здесь будет второй Сити. Пока вокруг сплошная стройка, зато цена на старте мне показалась вполне разумной. До работающей станции метро далековато, но я езжу на машине, так что меня это мало беспокоит. К выдаче ключей обещают открыть «Южный порт» в паре минут ходьбы от дома.",
+      "stars": 5,
+      "dignity": null,
+      "fault": null
+    },
+    {
+      "id": "a25d9438-8773-4818-92a1-da38d2cf2ecb",
+      "object": {
+        "name": "Emotion",
+        "url": "https://novostroev.ru/novostroyki/moskva/szao/khoroshyevo-mnyevniki/emotion/",
+        "element_id": null,
+        "iblock_code": "new_buildings"
+      },
+      "author": "Елена",
+      "text": "Мне удобно, что Звенигородское шоссе проходит совсем рядом с домом. По нему можно быстро выехать на Третье кольцо. С метро сложнее: до станции пешком минут двадцать. В хорошую погоду я бы с удовольствием прошлась.",
+      "stars": 5,
+      "dignity": null,
+      "fault": null
+    }
+  ]
+}
