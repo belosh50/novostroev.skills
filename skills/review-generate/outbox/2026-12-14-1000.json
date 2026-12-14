@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "reviews": [
+    {
+      "id": "b3d56d8a-372c-4f4a-a55f-968b7833c465",
+      "object": {
+        "name": "Символ",
+        "url": "https://novostroev.ru/novostroyki/moskva/uvao/lefortovo/simvol/",
+        "element_id": null,
+        "iblock_code": "new_buildings"
+      },
+      "author": "Алена",
+      "text": "Мы на пару дней приехали к друзьям в «Символ». Успели и по Москве погулять, и в несколько мест в самом квартале заглянуть. Меня удивило, сколько здесь кафе и ресторанов с разной кухней. Понравилось, что можно просто спуститься из квартиры и тут же выбрать, где вкусно поесть и приятно посидеть.",
+      "stars": 5,
+      "dignity": null,
+      "fault": null
+    },
+    {
+      "id": "4f4b883b-1c10-4da9-8d6d-38a006f81786",
+      "object": {
+        "name": "УЛЬТИМА Сити",
+        "url": "https://novostroev.ru/novostroyki/moskva/uvao/pechatniki/ultimasity/",
+        "element_id": null,
+        "iblock_code": "new_buildings"
+      },
+      "author": "Сергей",
+      "text": "Я долго сравнивал «УЛЬТИМА Сити» с вариантами комфорт-класса. Здесь меня подкупило, что школу и детский сад планируют прямо во дворе, а парковку — под землёй. Ещё в планах есть метро. В итоге я решил, что за всё это готов доплатить, и купил квартиру с видом на реку.",
+      "stars": 5,
+      "dignity": null,
+      "fault": null
+    },
+    {
+      "id": "ae7f21b7-aed2-4b09-a489-adad773bc0ac",
+      "object": {
+        "name": "Emotion",
+        "url": "https://novostroev.ru/novostroyki/moskva/szao/khoroshyevo-mnyevniki/emotion/",
+        "element_id": null,
+        "iblock_code": "new_buildings"
+      },
+      "author": "Ольга",
+      "text": "В прошлом месяце мы приехали сюда погулять и посмотреть, что есть вокруг. Мне понравилось, сколько в округе зелени. Ближе всего Серебряный Бор, но можно дойти и до Филёвского парка или Москворецкого. А больше всего меня порадовало, что рядом с домом набережная — целых девять километров для прогулок.",
+      "stars": 5,
+      "dignity": null,
+      "fault": null
+    }
+  ]
+}
