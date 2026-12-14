@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "reviews": [
+    {
+      "id": "5cd8988d-376c-48c6-92e2-e29d11977f7f",
+      "object": {
+        "name": "Символ",
+        "url": "https://novostroev.ru/novostroyki/moskva/uvao/lefortovo/simvol/",
+        "element_id": null,
+        "iblock_code": "new_buildings"
+      },
+      "author": "Федор",
+      "text": "Пока у меня от «Символа» хорошее впечатление. Понравилось, что вокруг уже обжитой район, без ощущения, что из дома выйдешь прямо на стройку или пустырь. И в самом квартале много зелени. По моим наблюдениям, в новых комплексах такое встречается нечасто.",
+      "stars": 4,
+      "dignity": null,
+      "fault": null
+    },
+    {
+      "id": "d6811778-674b-4292-9013-adab776dbbdd",
+      "object": {
+        "name": "УЛЬТИМА Сити",
+        "url": "https://novostroev.ru/novostroyki/moskva/uvao/pechatniki/ultimasity/",
+        "element_id": null,
+        "iblock_code": "new_buildings"
+      },
+      "author": "Svetlana",
+      "text": "Мы впервые покупали квартиру в новостройке и поначалу даже не знали, на что смотреть. В офисе нам показали проект, подробно всё объяснили и закрепили за нами менеджера. Потом, когда появлялись вопросы, мы обращались к нему и получали толковые советы. В итоге разобраться оказалось проще, чем мы думали. Покупкой довольны, уже хочется въехать.",
+      "stars": 5,
+      "dignity": null,
+      "fault": null
+    },
+    {
+      "id": "abfd2888-409b-4099-8f7c-f13a7a1b812b",
+      "object": {
+        "name": "Emotion",
+        "url": "https://novostroev.ru/novostroyki/moskva/szao/khoroshyevo-mnyevniki/emotion/",
+        "element_id": null,
+        "iblock_code": "new_buildings"
+      },
+      "author": "Тарас",
+      "text": "Мы выбрали это место в Хорошёво-Мнёвниках из-за близости к Большому Сити. Отсюда быстро добираться до делового центра, а на набережную можно ходить пешком. Мне кажется, в Москве редко удаётся найти такое сочетание, чтобы и деловой район был рядом, и можно было выйти на прогулку к воде.",
+      "stars": 5,
+      "dignity": null,
+      "fault": null
+    }
+  ]
+}
