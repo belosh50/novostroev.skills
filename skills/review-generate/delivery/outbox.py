@@ -1,5 +1,6 @@
 #!/usr/bin/python3
 """Deliver immutable main-branch review packets to the installed Bitrix receiver."""
+from datetime import datetime, timezone
 import json
 import os
 import re
@@ -20,6 +21,26 @@ def git(*args):
     return subprocess.check_output(["git", "--git-dir", str(REPO), *args], timeout=90)
 
 
+def scheduled_state(name, packet, now):
+    if "publish_at" not in packet and not name.startswith("daily-"):
+        return "due"
+    if len(packet["reviews"]) != 1:
+        raise ValueError("expected one scheduled review")
+    value = packet["publish_at"]
+    when = datetime.fromisoformat(value)
+    if when.isoformat() != value or not value.endswith("+03:00") or not 8 <= when.hour < 22:
+        raise ValueError("invalid Moscow publication time")
+    start, end = (8, 12) if when.hour < 12 else (12, 17) if when.hour < 17 else (17, 22)
+    slug = urlsplit(packet["reviews"][0]["object"]["url"]).path.rstrip("/").split("/")[-1]
+    if name != f"daily-{when.date()}-{start}-{slug}.json":
+        raise ValueError("unexpected slot filename")
+    if now < when:
+        return "waiting"
+    if now >= when.replace(hour=end, minute=0, second=0, microsecond=0):
+        return "expired"
+    return "due"
+
+
 def deliver(name, blob, receipts):
     receipt = receipts / name
     if receipt.exists():
@@ -33,6 +54,14 @@ def deliver(name, blob, receipts):
     rows = packet["reviews"]
     if packet["schema_version"] != 1 or not isinstance(rows, list):
         raise ValueError("invalid packet")
+    state = scheduled_state(name, packet, datetime.now(timezone.utc))
+    if state == "waiting":
+        return
+    if state == "expired":
+        tmp = receipt.with_suffix(".tmp")
+        tmp.write_text(json.dumps({"blob": blob, "status": "expired", "reviews": {}}) + "\n")
+        tmp.replace(receipt)
+        return
     ids = set()
     for row in rows:
         url = urlsplit(row["object"]["url"])

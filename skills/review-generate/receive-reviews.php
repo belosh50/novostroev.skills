@@ -49,8 +49,23 @@ try {
     if (strlen($raw) > 8388608) throw new RuntimeException('Packet exceeds 8 MiB');
     $packet = json_decode($raw, true);
     if (!isset($packet['schema_version'], $packet['reviews']) || $packet['schema_version'] !== 1 || !is_array($packet['reviews'])) throw new RuntimeException('Invalid packet');
+    $scheduled = array_key_exists('publish_at', $packet);
+    if ($scheduled) {
+        $value = plainField($packet, 'publish_at');
+        $when = DateTimeImmutable::createFromFormat(DATE_ATOM, $value);
+        if (!$when || $when->format(DATE_ATOM) !== $value || $when->format('P') !== '+03:00' || count($packet['reviews']) !== 1) {
+            throw new RuntimeException('Invalid scheduled packet');
+        }
+        $hour = (int)$when->format('H');
+        if ($hour < 8 || $hour >= 22) throw new RuntimeException('Outside publication hours');
+        $end = $when->setTime($hour < 12 ? 12 : ($hour < 17 ? 17 : 22), 0);
+    }
     $reviews = [];
     foreach ($packet['reviews'] as $row) {
+        if ($scheduled) {
+            $source = reviewUrl($row, 'source_url');
+            $row['text'] = plainField($row, 'text') . "\n\nИсточник отзыва (пересказ): " . $source;
+        }
         $review = prepareReview($row);
         if (isset($reviews[$review['id']])) throw new RuntimeException('Duplicate id in packet');
         $reviews[$review['id']] = $review;
@@ -70,6 +85,9 @@ try {
     if (!$approved) throw new RuntimeException('Missing review_show approval value');
     $lock = $DB->Query("SELECT GET_LOCK('novostroev_review_import', 30) AS acquired")->Fetch();
     if ($lock['acquired'] != 1) throw new RuntimeException('Import busy; retry');
+    if ($scheduled && (time() < $when->getTimestamp() || time() >= $end->getTimestamp())) {
+        throw new RuntimeException('Outside publication slot');
+    }
     $result = [];
     foreach ($reviews as $review) {
         $xml = 'review-generate-' . $review['id'];
