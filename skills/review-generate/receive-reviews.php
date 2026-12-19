@@ -63,8 +63,7 @@ try {
     $reviews = [];
     foreach ($packet['reviews'] as $row) {
         if ($scheduled) {
-            $source = reviewUrl($row, 'source_url');
-            $row['text'] = plainField($row, 'text') . "\n\nИсточник отзыва (пересказ): " . $source;
+            reviewUrl($row, "source_url");
         }
         $review = prepareReview($row);
         if (isset($reviews[$review['id']])) throw new RuntimeException('Duplicate id in packet');
