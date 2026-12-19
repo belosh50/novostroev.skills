@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "id": "0725aa75-0a21-4fdd-99ab-3fee259c7084",
+      "stars": 5,
+      "dignity": null,
+      "object": {
+        "element_id": null,
+        "iblock_code": "new_buildings",
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/ivanteevka-go/zapadnaya-ivanteevka/",
+        "name": "Западная Ивантеевка"
+      },
+      "fault": null,
+      "author": "Злата",
+      "source_url": "https://yandex.com/maps/org/zapadnaya_ivanteyevka/131035220641/reviews/",
+      "text": "Мне понравилось расположение дома. Школа и остановка совсем близко, а до центра ехать на автобусе всего одну остановку. До детской поликлиники и взрослой больницы, по моим прикидкам, минут пять. Ещё рассчитываю, что здесь будет свежий воздух."
+    }
+  ],
+  "publish_at": "2026-12-19T18:11:00+03:00",
+  "schema_version": 1
+}

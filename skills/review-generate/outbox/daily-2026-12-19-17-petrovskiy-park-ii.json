@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "id": "df267032-6192-438f-98f1-7e035a966244",
+      "stars": 4,
+      "dignity": null,
+      "object": {
+        "element_id": null,
+        "iblock_code": "new_buildings",
+        "url": "https://novostroev.ru/novostroyki/moskva/sao/savyelovskiy/petrovskiy-park-ii/",
+        "name": "Петровский парк II"
+      },
+      "fault": null,
+      "author": "Илья",
+      "source_url": "https://www.novostroy-m.ru/baza/jk_petrovskiy_park_ii/otzyvy",
+      "text": "Я хорошо знаю этот район. Мне удобно, что рядом есть и транспорт, и зелёные зоны. По моему впечатлению, новые дома вписываются в окружающую застройку. В целом вариант нравится, хотя у меня остаются вопросы по плотности застройки и парковке."
+    }
+  ],
+  "publish_at": "2026-12-19T19:47:00+03:00",
+  "schema_version": 1
+}

@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "id": "ec12790c-6204-460e-aae1-e5199ad60fed",
+      "stars": 5,
+      "dignity": null,
+      "object": {
+        "element_id": null,
+        "iblock_code": "new_buildings",
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/korolyev-go/korolyev/pokolenie-pervykh/",
+        "name": "Поколение Первых"
+      },
+      "fault": null,
+      "author": "Николай",
+      "source_url": "https://www.novostroy-m.ru/baza/arhitekturnyy_proekt_pokolenie_pervyh/otzyvy",
+      "text": "Мы давно ждали, когда на этом месте начнут строить. У нас дети, поэтому нам особенно подошло, что рядом есть школа и садик, а двор обещают закрытый. Парковка в проекте тоже предусмотрена. В отделе продаж нам помогли с одобрением ипотеки, и сделку удалось провести быстро. Теперь ждём свой дом."
+    }
+  ],
+  "publish_at": "2026-12-19T14:24:00+03:00",
+  "schema_version": 1
+}

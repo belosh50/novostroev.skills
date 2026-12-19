@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "id": "14387d40-66d5-48f2-937a-8e9c07e99d3f",
+      "stars": 4,
+      "dignity": null,
+      "object": {
+        "element_id": null,
+        "iblock_code": "new_buildings",
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/ivanteevka-go/novaya-ivanteevka/",
+        "name": "Новая Ивантеевка"
+      },
+      "fault": null,
+      "author": "Ангелина",
+      "source_url": "https://www.novostroy-m.ru/baza/arhitekturnyy_proekt_novaya_ivanteevka/otzyvy",
+      "text": "Когда я смотрела условия покупки в октябре 2025 года, обычная ипотека по тогдашним ставкам казалась мне слишком дорогой. Здесь можно было воспользоваться семейной ипотекой или маткапиталом. Ещё рассматривался вариант с трейд-ин. Мне понравилось, что есть несколько способов решить вопрос с покупкой."
+    }
+  ],
+  "publish_at": "2026-12-19T14:59:00+03:00",
+  "schema_version": 1
+}

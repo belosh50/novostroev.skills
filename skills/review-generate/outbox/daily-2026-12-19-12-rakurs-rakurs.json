@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "id": "b301b5ac-5681-4ce7-bdaa-9b0e63821a41",
+      "stars": 4,
+      "dignity": null,
+      "object": {
+        "element_id": null,
+        "iblock_code": "new_buildings",
+        "url": "https://novostroev.ru/novostroyki/moskva/szao/shchukino/rakurs-rakurs/",
+        "name": "Ракурс"
+      },
+      "fault": null,
+      "author": "Александр",
+      "source_url": "https://www.novostroy-m.ru/baza/arhitekturnyy_proekt_rakurs_rakurs/otzyvy",
+      "text": "Я ещё со студенческих лет хотел жить в этом районе и в итоге купил студию в «Ракурсе». Кроме самого места, мне понравилось, что в проекте есть коворкинг. Смущал только срок ожидания. В сентябре 2025 года до обещанного окончания стройки оставалось ещё около трёх лет."
+    }
+  ],
+  "publish_at": "2026-12-19T16:28:00+03:00",
+  "schema_version": 1
+}

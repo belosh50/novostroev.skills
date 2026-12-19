@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "id": "f24446cc-497e-46c2-9cb3-b6b80dc6bd7b",
+      "stars": 1,
+      "dignity": null,
+      "object": {
+        "element_id": null,
+        "iblock_code": "new_buildings",
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/ivanteevka-go/novaya-ivanteevka/",
+        "name": "Новая Ивантеевка"
+      },
+      "fault": null,
+      "author": "Татьяна",
+      "source_url": "https://zhk-novaya-ivanteevka-ivanteyevka-i.cian.ru/otzyvy/",
+      "text": "Я живу в Ивантеевке и покупать здесь квартиру не советую. До автобуса дойти легко, а до электрички, на мой взгляд, далеко. В пробках стоим даже вне часа пик, зимой дороги чистят плохо. По моему опыту, школы и сады переполнены, в поликлинику попасть сложно, а за детской больничной помощью приходится ехать в Пушкино. Сомневаюсь, что обещанные школы и сады появятся вовремя. Меня особенно беспокоит, как на узких дорогах в пробке проедет скорая."
+    }
+  ],
+  "publish_at": "2026-12-19T10:24:00+03:00",
+  "schema_version": 1
+}

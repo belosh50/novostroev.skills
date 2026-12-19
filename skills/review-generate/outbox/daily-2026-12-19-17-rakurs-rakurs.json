@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "id": "322e4854-62de-4b0d-9d26-13cbc1726ebb",
+      "stars": 4,
+      "dignity": null,
+      "object": {
+        "element_id": null,
+        "iblock_code": "new_buildings",
+        "url": "https://novostroev.ru/novostroyki/moskva/szao/shchukino/rakurs-rakurs/",
+        "name": "Ракурс"
+      },
+      "fault": null,
+      "author": "Ирина",
+      "source_url": "https://www.novostroy-m.ru/baza/arhitekturnyy_proekt_rakurs_rakurs/otzyvy",
+      "text": "Мне удобно, что в офис продаж у «Белорусской» можно заехать и в выходные. В самом проекте я обратила внимание на близость «Октябрьского Поля» и потолки от трёх метров. Особенно меня привлекла обещанная отделка. Рассчитываю, что благодаря ей не придётся закладывать ещё несколько месяцев на ремонт."
+    }
+  ],
+  "publish_at": "2026-12-19T17:10:00+03:00",
+  "schema_version": 1
+}

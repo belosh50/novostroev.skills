@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "id": "a901147e-ef80-494a-b407-16aa65c075b4",
+      "stars": 2,
+      "dignity": null,
+      "object": {
+        "element_id": null,
+        "iblock_code": "new_buildings",
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/korolyev-go/korolyev/pokolenie-pervykh/",
+        "name": "Поколение Первых"
+      },
+      "fault": null,
+      "author": "Оля",
+      "source_url": "https://www.novostroy-m.ru/baza/arhitekturnyy_proekt_pokolenie_pervyh/otzyvy",
+      "text": "В декабре 2025 года я два дня пыталась дозвониться в отдел продаж, но трубку так и не взяли. На сайте тоже было трудно разобраться, он показался мне устаревшим и неудобным. Обидно, потому что и место, и сам застройщик мне в целом нравились. Хотелось бы, чтобы руководство обратило внимание на работу с покупателями."
+    }
+  ],
+  "publish_at": "2026-12-19T08:24:00+03:00",
+  "schema_version": 1
+}

@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "id": "de3fca1a-9d72-4133-937d-f39e5e39e08c",
+      "stars": 4,
+      "dignity": null,
+      "object": {
+        "element_id": null,
+        "iblock_code": "new_buildings",
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/korolyev-go/korolyev/pokolenie-pervykh/",
+        "name": "Поколение Первых"
+      },
+      "fault": null,
+      "author": "Жанна",
+      "source_url": "https://www.novostroy-m.ru/baza/arhitekturnyy_proekt_pokolenie_pervyh/otzyvy",
+      "text": "Мне понравилось, что все десять домов разной высоты, так квартал выглядит интереснее. Но больше всего меня заинтересовало, как устроено общее основание домов. Там планируют разместить кладовые и парковку в два уровня. Удобно, что за вещами и к машине не придётся далеко идти. Надеюсь, мест для машин хватит всем."
+    }
+  ],
+  "publish_at": "2026-12-19T18:50:00+03:00",
+  "schema_version": 1
+}

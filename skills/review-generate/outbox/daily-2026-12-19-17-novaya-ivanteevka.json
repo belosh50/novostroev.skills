@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "id": "7d957991-ca6c-466a-8306-9b673ff7137a",
+      "stars": 4,
+      "dignity": null,
+      "object": {
+        "element_id": null,
+        "iblock_code": "new_buildings",
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/ivanteevka-go/novaya-ivanteevka/",
+        "name": "Новая Ивантеевка"
+      },
+      "fault": null,
+      "author": "Алексей",
+      "source_url": "https://www.novostroy-m.ru/baza/arhitekturnyy_proekt_novaya_ivanteevka/otzyvy",
+      "text": "По моим впечатлениям, здесь будет уютно небольшой семье. Мне понравилось, как компактно всё устроено. В вариантах, которые я оценивал, не было балконов. Меня это устраивало, но тем, кому балкон нужен, советую обратить на это внимание."
+    }
+  ],
+  "publish_at": "2026-12-19T20:48:00+03:00",
+  "schema_version": 1
+}

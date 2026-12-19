@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "id": "72e950ea-4446-4100-be37-8db16659e9f6",
+      "stars": 4,
+      "dignity": null,
+      "object": {
+        "element_id": null,
+        "iblock_code": "new_buildings",
+        "url": "https://novostroev.ru/novostroyki/moskva/szao/shchukino/rakurs-rakurs/",
+        "name": "Ракурс"
+      },
+      "fault": null,
+      "author": "Яна",
+      "source_url": "https://mskguru.ru/novostroyki/5136-zhk-rakurs/reviews",
+      "text": "Мы снимали квартиру в этом районе, потом переехали к родителям в Химки. Работа осталась в Щукине, и теперь на дорогу уходит много времени. Когда появилась возможность купить своё жильё, выбрали «Ракурс». Под льготную ипотеку мы не подошли, поэтому оформили траншевую. По нашим расчётам, это позволит обойтись без процентов, пока ждём сдачи дома."
+    }
+  ],
+  "publish_at": "2026-12-19T11:34:00+03:00",
+  "schema_version": 1
+}

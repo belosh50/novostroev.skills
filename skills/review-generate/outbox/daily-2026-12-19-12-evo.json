@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "id": "d97b68b3-8755-4cc5-973b-f1fab9acae29",
+      "stars": 4,
+      "dignity": null,
+      "object": {
+        "element_id": null,
+        "iblock_code": "new_buildings",
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/reutov-go/reutov/evo/",
+        "name": "EVO (Эво)"
+      },
+      "fault": null,
+      "author": "Ольга",
+      "source_url": "https://www.novostroy-m.ru/baza/jiloy_kompleks_evo_evo/otzyvy",
+      "text": "Я рассматриваю квартиру в Реутове как вложение. Пока дом строится, цена для меня привлекательнее, чем у готового жилья. Рассчитываю, что за пару лет с развитием района и благодаря МЦД квартира подорожает. При выборе я также смотрела, как застройщик соблюдает сроки и есть ли эскроу. После сдачи планирую квартиру сдавать."
+    }
+  ],
+  "publish_at": "2026-12-19T13:20:00+03:00",
+  "schema_version": 1
+}

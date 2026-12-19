@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "id": "c0df31fd-f1ef-4e52-959c-998b9a418b3c",
+      "stars": 5,
+      "dignity": null,
+      "object": {
+        "element_id": null,
+        "iblock_code": "new_buildings",
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/ivanteevka-go/zapadnaya-ivanteevka/",
+        "name": "Западная Ивантеевка"
+      },
+      "fault": null,
+      "author": "Валерия",
+      "source_url": "https://www.novostroy-m.ru/baza/arhitekturnyy_proekt_zapadnaya_ivanteevka/otzyvy",
+      "text": "Когда я приезжала в офис продаж, мне понравилось, что рядом уже есть новая школа и спорткомплекс «Олимп». На Ярославское шоссе тоже можно быстро выехать. На тот момент стройка, по моим впечатлениям, шла быстро. В офисе меня встретили приветливо, за чаем ответили на все вопросы."
+    }
+  ],
+  "publish_at": "2026-12-19T12:41:00+03:00",
+  "schema_version": 1
+}

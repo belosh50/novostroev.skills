@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "id": "4cc90bfb-2ba9-40f3-b95d-04002a2eb2fa",
+      "stars": 5,
+      "dignity": null,
+      "object": {
+        "element_id": null,
+        "iblock_code": "new_buildings",
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/ivanteevka-go/zapadnaya-ivanteevka/",
+        "name": "Западная Ивантеевка"
+      },
+      "fault": null,
+      "author": "Дариан",
+      "source_url": "https://www.novostroy-m.ru/baza/arhitekturnyy_proekt_zapadnaya_ivanteevka/otzyvy",
+      "text": "Я сравнивал, сколько времени займёт дорога до Алексеевской отсюда и от нескольких новостроек в Мытищах. По моим расчётам, разница получилась совсем небольшой. Для меня многое решает близкий выезд на Ярославское шоссе. При таком же времени в пути квартира здесь выходила заметно дешевле."
+    }
+  ],
+  "publish_at": "2026-12-19T09:06:00+03:00",
+  "schema_version": 1
+}

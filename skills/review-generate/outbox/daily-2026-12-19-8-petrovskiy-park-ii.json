@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "id": "4f06c7fa-1cdd-4a81-afca-37ecf1c8ff60",
+      "stars": 3,
+      "dignity": null,
+      "object": {
+        "element_id": null,
+        "iblock_code": "new_buildings",
+        "url": "https://novostroev.ru/novostroyki/moskva/sao/savyelovskiy/petrovskiy-park-ii/",
+        "name": "Петровский парк II"
+      },
+      "fault": null,
+      "author": "Андрей",
+      "source_url": "https://zhk-petrovskiy-park-ii-i.cian.ru/otzyvy/",
+      "text": "Мне понравились почти квадратные комнаты, с расстановкой мебели в них проще. Потолки 3,1 метра, окна с подоконниками, и фасад мне тоже приглянулся. Смущает масштаб дома: по моим данным, здесь 1120 квартир, в том числе много студий. К качеству строительства у РГ я тоже отношусь скептически."
+    }
+  ],
+  "publish_at": "2026-12-19T10:51:00+03:00",
+  "schema_version": 1
+}

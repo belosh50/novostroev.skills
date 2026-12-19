@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "id": "9df888fe-15eb-42d4-88fb-931f990f687f",
+      "stars": 4,
+      "dignity": null,
+      "object": {
+        "element_id": null,
+        "iblock_code": "new_buildings",
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/reutov-go/reutov/evo/",
+        "name": "EVO (Эво)"
+      },
+      "fault": null,
+      "author": "Эля",
+      "source_url": "https://www.novostroy-m.ru/baza/jiloy_kompleks_evo_evo/otzyvy",
+      "text": "Нам хотелось, чтобы дома у каждого было своё место. В этой планировке мы можем одну комнату отдать под детскую, а в другой устроить кабинет. При этом на кухне достаточно места, чтобы собираться всей семьёй за ужином и принимать гостей."
+    }
+  ],
+  "publish_at": "2026-12-19T21:23:00+03:00",
+  "schema_version": 1
+}

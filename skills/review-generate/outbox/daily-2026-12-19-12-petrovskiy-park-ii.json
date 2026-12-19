@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "id": "45e45487-c44e-45d0-a588-f39396862d94",
+      "stars": 5,
+      "dignity": null,
+      "object": {
+        "element_id": null,
+        "iblock_code": "new_buildings",
+        "url": "https://novostroev.ru/novostroyki/moskva/sao/savyelovskiy/petrovskiy-park-ii/",
+        "name": "Петровский парк II"
+      },
+      "fault": null,
+      "author": "Климент",
+      "source_url": "https://www.novostroy-m.ru/baza/jk_petrovskiy_park_ii/otzyvy",
+      "text": "Когда я впервые приехал сюда, удивился, как тихо в районе при такой близости к оживлённым дорогам. Подъехать можно с трёх сторон, со стороны ТТК, Ленинградки и Бутырской. До центра мне удобно и на машине, и на метро. Тогда на стройке активно работала техника, и я надеялся, что дом закончат в срок."
+    }
+  ],
+  "publish_at": "2026-12-19T15:38:00+03:00",
+  "schema_version": 1
+}

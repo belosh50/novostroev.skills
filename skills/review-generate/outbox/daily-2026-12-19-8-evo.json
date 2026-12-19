@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "id": "8f7a3762-bf01-4cba-b957-721232050522",
+      "stars": 5,
+      "dignity": null,
+      "object": {
+        "element_id": null,
+        "iblock_code": "new_buildings",
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/reutov-go/reutov/evo/",
+        "name": "EVO (Эво)"
+      },
+      "fault": null,
+      "author": "Катя",
+      "source_url": "https://www.novostroy-m.ru/baza/jiloy_kompleks_evo_evo/otzyvy",
+      "text": "Мы переезжаем из Воронежа с двумя детьми. Выбирали так, чтобы и до школы, и до садика можно было дойти пешком. В итоге решающим оказалось соседство со школой № 1200 и «Ромашкой». В проекте нам также понравились закрытый двор-сад на шести гектарах и четыре лифта на подъезд. Когда выбирали квартиру, рассчитывали на готовность первых четырёх корпусов к весне."
+    }
+  ],
+  "publish_at": "2026-12-19T09:54:00+03:00",
+  "schema_version": 1
+}
