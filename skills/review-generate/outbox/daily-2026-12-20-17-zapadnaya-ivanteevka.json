@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "id": "86ce59c8-5cec-45f5-b6ea-a2325543c62a",
+      "source_url": "https://yandex.com/maps/org/zapadnaya_ivanteyevka/131035220641/reviews/",
+      "object": {
+        "element_id": null,
+        "iblock_code": "new_buildings",
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/ivanteevka-go/zapadnaya-ivanteevka/",
+        "name": "Западная Ивантеевка"
+      },
+      "dignity": null,
+      "author": "Ольга",
+      "fault": null,
+      "text": "До начала стройки здесь росло много берёз. По моей оценке, вырубили не меньше пятисот деревьев. Ещё меня беспокоит соседство со стадионом «Олимп»: там проходят матчи и тренировки, по вечерам могут мешать прожекторы и шум болельщиков. Хотелось бы также узнать, сколько машин поместится у дома и каким будет напор воды на 25-м этаже.",
+      "stars": 2
+    }
+  ],
+  "schema_version": 1,
+  "publish_at": "2026-12-20T21:35:00+03:00"
+}

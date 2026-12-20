@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "id": "86c92b1e-2011-4e1e-bee4-e3ce170d2b35",
+      "source_url": "https://yandex.com/maps/org/novaya_ivanteyevka/3283902898/reviews/",
+      "object": {
+        "element_id": null,
+        "iblock_code": "new_buildings",
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/ivanteevka-go/ivanteevka/novaya-ivanteevka/",
+        "name": "Новая Ивантеевка"
+      },
+      "dignity": null,
+      "author": "Альберт",
+      "fault": null,
+      "text": "Только после оформления ипотеки мы узнали, что за балкон на плане мы приняли площадку для кондиционеров. Сами не переспросили, но за 50 тысяч рублей, которые с нас взяли за бронь, я ожидал более подробной консультации. За оформление кладовой нам назвали ещё 30 тысяч риелтору. Надеюсь, во дворе сделают хорошие площадки, а до станции можно будет идти по освещённому тротуару.",
+      "stars": 2
+    }
+  ],
+  "schema_version": 1,
+  "publish_at": "2026-12-20T20:26:00+03:00"
+}

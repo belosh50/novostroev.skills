@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "id": "9c972867-1567-4b5d-bf79-1b72a0d71ab0",
+      "source_url": "https://mskguru.ru/novostroyki/5136-zhk-rakurs/reviews",
+      "object": {
+        "element_id": null,
+        "iblock_code": "new_buildings",
+        "url": "https://novostroev.ru/novostroyki/moskva/szao/shchukino/rakurs-rakurs/",
+        "name": "Ракурс"
+      },
+      "dignity": null,
+      "author": "София",
+      "fault": null,
+      "text": "Для меня главным вопросом было, сколько времени займут поездки. Рядом с «Ракурсом» есть метро, да и на машине расположение кажется удобным. По карте до Третьего кольца получается минут десять, до «Авиапарка» примерно столько же.",
+      "stars": 4
+    }
+  ],
+  "schema_version": 1,
+  "publish_at": "2026-12-20T19:12:00+03:00"
+}

@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "id": "47c4bf8f-9d13-40c6-b364-a06ce506b8dd",
+      "source_url": "https://yandex.com/maps/org/zapadnaya_ivanteyevka/131035220641/reviews/",
+      "object": {
+        "element_id": null,
+        "iblock_code": "new_buildings",
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/ivanteevka-go/zapadnaya-ivanteevka/",
+        "name": "Западная Ивантеевка"
+      },
+      "dignity": null,
+      "author": "Екатерина",
+      "fault": null,
+      "text": "Начали с просмотра квартир на сайте, а потом с нами связалась Карина. Она подробно объяснила, что к чему, показала варианты и помогла с документами. Когда мы с мужем пришли в офис, нас приняла другая сотрудница, и её манера общения меня неприятно удивила. Хорошо, что с выбором нам помогала Карина. Квартиру в итоге купили большую и светлую.",
+      "stars": 4
+    }
+  ],
+  "schema_version": 1,
+  "publish_at": "2026-12-20T08:48:00+03:00"
+}

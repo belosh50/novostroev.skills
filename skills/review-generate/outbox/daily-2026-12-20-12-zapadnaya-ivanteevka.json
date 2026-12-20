@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "id": "c76778ec-94a8-4a1a-998f-9294f75b66d9",
+      "source_url": "https://yandex.com/maps/org/zapadnaya_ivanteyevka/131035220641/reviews/",
+      "object": {
+        "element_id": null,
+        "iblock_code": "new_buildings",
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/ivanteevka-go/zapadnaya-ivanteevka/",
+        "name": "Западная Ивантеевка"
+      },
+      "dignity": null,
+      "author": "Леший",
+      "fault": null,
+      "text": "Я уже выбрал квартиру и хотел оформить ипотеку. Пробовал звонить и по номеру с сайта комплекса, и по контактам «Профи-Инвеста». Сделал больше десяти звонков, но трубку так никто и не взял. При таком отношении я уже сомневаюсь, заинтересованы ли здесь в покупателях.",
+      "stars": 2
+    }
+  ],
+  "schema_version": 1,
+  "publish_at": "2026-12-20T15:30:00+03:00"
+}

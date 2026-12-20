@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "id": "a6912c58-b122-4d57-bd8d-e82e833f6162",
+      "source_url": "https://yandex.com/maps/org/pokoleniye_pervykh/168754493806/reviews/",
+      "object": {
+        "element_id": null,
+        "iblock_code": "new_buildings",
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/korolyev-go/korolyev/pokolenie-pervykh/",
+        "name": "Поколение Первых"
+      },
+      "dignity": null,
+      "author": "Анна",
+      "fault": null,
+      "text": "Я сразу предупредила в офисе, что покупать планирую примерно через год. Несмотря на это, со мной подробно разобрали варианты и ответили на все вопросы. Мне есть с чем сравнить, до этого я побывала в нескольких компаниях. У меня маленькие дети, поэтому особенно важно, что двор планируют закрыть. Понравились и сами дома, и место.",
+      "stars": 5
+    }
+  ],
+  "schema_version": 1,
+  "publish_at": "2026-12-20T13:11:00+03:00"
+}

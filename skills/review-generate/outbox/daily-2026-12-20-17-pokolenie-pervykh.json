@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "id": "51bcf4e9-4e18-4f40-a4b8-b3cff09be8b9",
+      "source_url": "https://yandex.com/maps/org/pokoleniye_pervykh/168754493806/reviews/",
+      "object": {
+        "element_id": null,
+        "iblock_code": "new_buildings",
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/korolyev-go/korolyev/pokolenie-pervykh/",
+        "name": "Поколение Первых"
+      },
+      "dignity": null,
+      "author": "Дмитрий",
+      "fault": null,
+      "text": "Для меня один из главных плюсов здесь — соседство с «Глобусом». В одном месте можно купить продукты, одежду и взять готовую еду, что особенно удобно, если живёшь один. По панораме мне понравилось, каким должен получиться внутренний двор. Пробки в этом районе я бы учитывал, особенно если каждый день нужно ездить на работу. После разговора с менеджером у меня осталось хорошее впечатление о проекте.",
+      "stars": 4
+    }
+  ],
+  "schema_version": 1,
+  "publish_at": "2026-12-20T18:34:00+03:00"
+}

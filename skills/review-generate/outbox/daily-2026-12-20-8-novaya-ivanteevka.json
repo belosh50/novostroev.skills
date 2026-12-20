@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "id": "d5df4309-73ff-4a3c-bf29-1f4834c8d5af",
+      "source_url": "https://yandex.com/maps/org/novaya_ivanteyevka/3283902898/reviews/",
+      "object": {
+        "element_id": null,
+        "iblock_code": "new_buildings",
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/ivanteevka-go/ivanteevka/novaya-ivanteevka/",
+        "name": "Новая Ивантеевка"
+      },
+      "dignity": null,
+      "author": "Максим",
+      "fault": null,
+      "text": "Мне понравилось, что планировки позволяют объединить несколько квартир. По расположению тоже удобно: до «Зелёного Бора» можно дойти пешком, а на машине рядом выезд на Ярославское шоссе. Я отдельно посмотрел планы по соседней территории. На 2027 год там были заявлены садик, школа и поликлиника.",
+      "stars": 5
+    }
+  ],
+  "schema_version": 1,
+  "publish_at": "2026-12-20T10:50:00+03:00"
+}

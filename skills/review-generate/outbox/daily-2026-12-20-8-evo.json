@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "id": "9ad67094-9f41-4621-89eb-b708c33045ed",
+      "source_url": "https://yandex.com/maps/org/evo/77151566477/reviews/?page=2",
+      "object": {
+        "element_id": null,
+        "iblock_code": "new_buildings",
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/reutov-go/reutov/evo/",
+        "name": "EVO (Эво)"
+      },
+      "dignity": null,
+      "author": "Илья",
+      "fault": null,
+      "text": "Квартиру я принял 30 августа. Обратил внимание, как защитили лифты и первый этаж. Обычно в таких местах вижу фанеру, а здесь всё аккуратно закрыли защитными щитами. Это меня порадовало.",
+      "stars": 4
+    }
+  ],
+  "schema_version": 1,
+  "publish_at": "2026-12-20T09:52:00+03:00"
+}

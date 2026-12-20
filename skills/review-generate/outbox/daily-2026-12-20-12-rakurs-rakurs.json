@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "id": "692d3a04-0d0d-48e0-b3c0-0e783c374cd3",
+      "source_url": "https://mskguru.ru/novostroyki/5136-zhk-rakurs/reviews",
+      "object": {
+        "element_id": null,
+        "iblock_code": "new_buildings",
+        "url": "https://novostroev.ru/novostroyki/moskva/szao/shchukino/rakurs-rakurs/",
+        "name": "Ракурс"
+      },
+      "dignity": null,
+      "author": "Артур",
+      "fault": null,
+      "text": "Я купил здесь квартиру, пока ещё можно было найти сравнительно недорогой вариант. За стройкой слежу по отчётам на сайте, их выкладывают каждый месяц. Если судить по ним, на момент моего отзыва всё шло по плану. Ещё мне очень понравилась форма домов, для Москвы такой облик довольно необычен.",
+      "stars": 4
+    }
+  ],
+  "schema_version": 1,
+  "publish_at": "2026-12-20T16:26:00+03:00"
+}

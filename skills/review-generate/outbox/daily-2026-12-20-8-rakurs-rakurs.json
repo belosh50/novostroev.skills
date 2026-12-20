@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "id": "9f838aa4-5deb-41fe-8b51-d40d964be2b7",
+      "source_url": "https://mskguru.ru/novostroyki/5136-zhk-rakurs/reviews",
+      "object": {
+        "element_id": null,
+        "iblock_code": "new_buildings",
+        "url": "https://novostroev.ru/novostroyki/moskva/szao/shchukino/rakurs-rakurs/",
+        "name": "Ракурс"
+      },
+      "dignity": null,
+      "author": "Людмила",
+      "fault": null,
+      "text": "Дети будут у нас в гостях, жить вместе постоянно мы не планируем. Поэтому при выборе квартиры нам было важнее найти просторную кухню-гостиную, чем ещё одну, третью спальню. В «Ракурсе» подобрали планировку, где на проходы между комнатами уходит совсем немного места. Сын уже посмотрел план и выбрал, где будет ночевать, хотя мы его ещё даже не звали.",
+      "stars": 5
+    }
+  ],
+  "schema_version": 1,
+  "publish_at": "2026-12-20T08:10:00+03:00"
+}

@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "id": "f959cd0d-c710-4194-b906-e9ddad60b1da",
+      "source_url": "https://yandex.com/maps/org/pokoleniye_pervykh/168754493806/reviews/",
+      "object": {
+        "element_id": null,
+        "iblock_code": "new_buildings",
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/korolyev-go/korolyev/pokolenie-pervykh/",
+        "name": "Поколение Первых"
+      },
+      "dignity": null,
+      "author": "алексей",
+      "fault": null,
+      "text": "Попросил отдел продаж показать фотографии вида из квартир. Мне обещали всё выяснить и перезвонить, но прошло больше недели, а ответа я так и не получил. Тогда приехал сам. В офисе сказали, что фотографий не будет и посмотреть вид до покупки тоже нельзя. Поначалу проект мне нравился, но покупать вслепую после такого общения совсем не хочется.",
+      "stars": 1
+    }
+  ],
+  "schema_version": 1,
+  "publish_at": "2026-12-20T11:38:00+03:00"
+}

@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "id": "e0ecd8ad-b7b1-4cfe-ba11-ddcdef8a6be9",
+      "source_url": "https://yandex.com/maps/org/evo/77151566477/reviews/?page=2",
+      "object": {
+        "element_id": null,
+        "iblock_code": "new_buildings",
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/reutov-go/reutov/evo/",
+        "name": "EVO (Эво)"
+      },
+      "dignity": null,
+      "author": "Максим",
+      "fault": null,
+      "text": "Когда я следил за стройкой, срок сдачи меняли из месяца в месяц. По ответам менеджеров у меня сложилось впечатление, что они и сами плохо знают, как идут работы. Ещё я сравнил готовые детские площадки с картинками проекта. На мой взгляд, разница очень большая.",
+      "stars": 2
+    }
+  ],
+  "schema_version": 1,
+  "publish_at": "2026-12-20T15:02:00+03:00"
+}

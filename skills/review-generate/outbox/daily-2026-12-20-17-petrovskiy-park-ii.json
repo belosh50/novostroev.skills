@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "id": "f4e04b08-9243-4326-85a0-980a961a0024",
+      "source_url": "https://yandex.kz/maps/org/petrovskiy_park_ii/233149887608/reviews/",
+      "object": {
+        "element_id": null,
+        "iblock_code": "new_buildings",
+        "url": "https://novostroev.ru/novostroyki/moskva/sao/savyelovskiy/petrovskiy-park-ii/",
+        "name": "Петровский парк II"
+      },
+      "dignity": null,
+      "author": "Marina",
+      "fault": null,
+      "text": "Мы выбрали квартиру во многом из-за района. За несколько месяцев жизни здесь убедились, что с местом угадали: до «Динамо» близко и всё необходимое рядом. Уже приходилось обращаться в управляющую компанию, и некоторые вопросы решались медленнее, чем хотелось бы. Дом и квартира мне нравятся, осталось дождаться, когда у большинства соседей закончатся ремонты.",
+      "stars": 4
+    }
+  ],
+  "schema_version": 1,
+  "publish_at": "2026-12-20T17:22:00+03:00"
+}

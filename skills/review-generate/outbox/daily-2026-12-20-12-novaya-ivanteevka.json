@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "id": "501919ab-d815-4458-8810-71c8911bcc7d",
+      "source_url": "https://yandex.com/maps/org/novaya_ivanteyevka/3283902898/reviews/",
+      "object": {
+        "element_id": null,
+        "iblock_code": "new_buildings",
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/ivanteevka-go/ivanteevka/novaya-ivanteevka/",
+        "name": "Новая Ивантеевка"
+      },
+      "dignity": null,
+      "author": "Krasota",
+      "fault": null,
+      "text": "В августе мне уже называли март 2027 года, хотя двумя месяцами раньше говорили, что закончат до конца 2026-го. По моим подсчётам, отставание от первоначального срока составило год. Теперь, как мне объяснили, обе очереди хотят сдать вместе. Ещё меня тревожит близость завода металлоконструкций. Хотелось бы знать, проверяли ли здесь качество воздуха и соблюдено ли необходимое расстояние до производства.",
+      "stars": 2
+    }
+  ],
+  "schema_version": 1,
+  "publish_at": "2026-12-20T13:48:00+03:00"
+}

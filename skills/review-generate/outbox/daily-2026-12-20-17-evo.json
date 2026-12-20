@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "id": "774d86c2-62fc-4e64-802b-f825679c2292",
+      "source_url": "https://yandex.com/maps/org/evo/77151566477/reviews/?page=2",
+      "object": {
+        "element_id": null,
+        "iblock_code": "new_buildings",
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/reutov-go/reutov/evo/",
+        "name": "EVO (Эво)"
+      },
+      "dignity": null,
+      "author": "Лилия",
+      "fault": null,
+      "text": "С маленьким ребёнком я в первую очередь смотрю, где во дворе придётся пересекаться с машинами. В «Эво» мне понравилось, что внутри двора движение не планируется. Надеюсь, с коляской можно будет спокойно гулять и не выглядывать за каждым поворотом, не едет ли кто-нибудь.",
+      "stars": 4
+    }
+  ],
+  "schema_version": 1,
+  "publish_at": "2026-12-20T19:39:00+03:00"
+}
