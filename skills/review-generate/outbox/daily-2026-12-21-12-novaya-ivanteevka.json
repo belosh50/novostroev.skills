@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "text": "Цены на квартиры показались мне приемлемыми, но в итоге мы отказались от покупки. От менеджеров мне удалось узнать о самом комплексе совсем немного. При этом, как мне объяснили, сначала нужно оплатить бронь и без неё купить квартиру нельзя. После такой консультации желания оформлять её у меня не осталось.",
+      "source_url": "https://yandex.com/maps/org/novaya_ivanteyevka/3283902898/reviews/",
+      "id": "6c0c85b7-557d-4ca6-b4d3-4a8ef522b7e4",
+      "dignity": null,
+      "stars": 2,
+      "author": "Анастасия",
+      "object": {
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/ivanteevka-go/ivanteevka/novaya-ivanteevka/",
+        "iblock_code": "new_buildings",
+        "element_id": null,
+        "name": "Новая Ивантеевка"
+      },
+      "fault": null
+    }
+  ],
+  "publish_at": "2026-12-21T15:29:00+03:00",
+  "schema_version": 1
+}

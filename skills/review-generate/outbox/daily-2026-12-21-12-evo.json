@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "text": "Перед подписанием договора я хотел разобраться, как устроены расчёты через эскроу, какие документы понадобятся и в каком порядке вносить деньги. Мне понравилось, что на встрече отвечали по документам и не отвлекались на картинки будущего комплекса. Материалы я забрал с собой и дома ещё раз всё проверил.",
+      "source_url": "https://www.novostroy-m.ru/baza/jiloy_kompleks_evo_evo/otzyvy",
+      "id": "5ff0d43b-70c6-4982-ae14-108a39db81e9",
+      "dignity": null,
+      "stars": 4,
+      "author": "Алексей",
+      "object": {
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/reutov-go/reutov/evo/",
+        "iblock_code": "new_buildings",
+        "element_id": null,
+        "name": "EVO (Эво)"
+      },
+      "fault": null
+    }
+  ],
+  "publish_at": "2026-12-21T13:14:00+03:00",
+  "schema_version": 1
+}

@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "text": "Я живу рядом со стройкой. В декабре 2024 года по ночам забивали сваи, и спать из-за этого было невозможно. Регулярно чувствовался запах гари, дым доходил до стадиона. У дома напротив было столько машин строителей, что приезжавшим туда людям негде было припарковаться. Организацией работ мы тогда были очень недовольны.",
+      "source_url": "https://yandex.ru/maps/org/zapadnaya_ivanteyevka/131035220641/reviews/",
+      "id": "9ec38018-04f6-4c3d-ba00-958b3541e404",
+      "dignity": null,
+      "stars": 1,
+      "author": "Елена",
+      "object": {
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/ivanteevka-go/zapadnaya-ivanteevka/",
+        "iblock_code": "new_buildings",
+        "element_id": null,
+        "name": "Западная Ивантеевка"
+      },
+      "fault": null
+    }
+  ],
+  "publish_at": "2026-12-21T14:19:00+03:00",
+  "schema_version": 1
+}

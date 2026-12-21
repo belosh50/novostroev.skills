@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "text": "Я бы не выбрал это место, если бы пришлось каждый день ездить на работу в Москву. В будни выехать на Ярославское шоссе очень тяжело, а на общественном транспорте до железнодорожных станций, по моим прикидкам, около часа. Постоянно ездить на такси для меня слишком дорого. На южном направлении я видел похожие квартиры дешевле, с балконами и всего в одной остановке от МЦД.",
+      "source_url": "https://yandex.com/maps/org/novaya_ivanteyevka/3283902898/reviews/",
+      "id": "b9fca294-a15c-4026-b314-b31e8cdbe9c9",
+      "dignity": null,
+      "stars": 2,
+      "author": "Михаил",
+      "object": {
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/ivanteevka-go/ivanteevka/novaya-ivanteevka/",
+        "iblock_code": "new_buildings",
+        "element_id": null,
+        "name": "Новая Ивантеевка"
+      },
+      "fault": null
+    }
+  ],
+  "publish_at": "2026-12-21T18:17:00+03:00",
+  "schema_version": 1
+}

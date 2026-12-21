@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "text": "Мы купили однушку для дочери. В год, когда по плану должны сдать дом, она как раз будет поступать в вуз, поэтому очень надеемся на соблюдение сроков. Даже если учиться придётся далеко от дома, рядом есть и метро, и МЦК. Район мне кажется безопасным, да и сам проект довольно необычный.",
+      "source_url": "https://zhk-rakurs-k-1-i.cian.ru/otzyvy/",
+      "id": "e53ce570-69f3-41e8-bdfa-74bde959338c",
+      "dignity": null,
+      "stars": 5,
+      "author": "Любовь",
+      "object": {
+        "url": "https://novostroev.ru/novostroyki/moskva/szao/shchukino/rakurs-rakurs/",
+        "iblock_code": "new_buildings",
+        "element_id": null,
+        "name": "Ракурс"
+      },
+      "fault": null
+    }
+  ],
+  "publish_at": "2026-12-21T12:25:00+03:00",
+  "schema_version": 1
+}

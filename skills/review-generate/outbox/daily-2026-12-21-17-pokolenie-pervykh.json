@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "text": "Больше всего меня беспокоит, как район справится с нагрузкой. Общественный транспорт, по моим наблюдениям, и так переполнен, на въезде и выезде пробки. Для школьников предполагается пристройка к школе № 5. С парковкой у меня тоже большие сомнения: боюсь, что в итоге придётся искать место у «Глобуса».",
+      "source_url": "https://yandex.com/maps/org/pokoleniye_pervykh/168754493806/reviews/",
+      "id": "e3f097c2-ea1f-422e-a0f3-906bae199513",
+      "dignity": null,
+      "stars": 2,
+      "author": "Александр",
+      "object": {
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/korolyev-go/korolyev/pokolenie-pervykh/",
+        "iblock_code": "new_buildings",
+        "element_id": null,
+        "name": "Поколение Первых"
+      },
+      "fault": null
+    }
+  ],
+  "publish_at": "2026-12-21T17:17:00+03:00",
+  "schema_version": 1
+}

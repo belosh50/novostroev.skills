@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "text": "В июне 2024 года я посмотрел, сколько парковочных мест предусмотрели у домов. По проекту, который я видел, на 884 квартиры приходилось всего 88 мест на придомовой территории. Это примерно одно место на десять квартир. С учётом того, что в некоторых семьях по две машины, мне такое соотношение кажется совсем неудачным.",
+      "source_url": "https://yandex.ru/maps/org/zapadnaya_ivanteyevka/131035220641/reviews/",
+      "id": "9c4950f1-adaf-49ab-abf5-6ee05ac71c06",
+      "dignity": null,
+      "stars": 2,
+      "author": "Олег",
+      "object": {
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/ivanteevka-go/zapadnaya-ivanteevka/",
+        "iblock_code": "new_buildings",
+        "element_id": null,
+        "name": "Западная Ивантеевка"
+      },
+      "fault": null
+    }
+  ],
+  "publish_at": "2026-12-21T18:58:00+03:00",
+  "schema_version": 1
+}

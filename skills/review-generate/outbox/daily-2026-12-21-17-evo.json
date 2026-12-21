@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "text": "Я дважды приезжал в офис «Эво» из-за условий в рекламе. Сначала заинтересовала низкая ставка по ипотеке, но на месте мне предложили искать другой вариант. Позже на ЦИАН увидел подходящую цену и скидку 10% за оплату своими средствами. В офисе даже со скидкой сумма вышла выше, чем в объявлении. По телефону проверить условия заранее мне не удалось. Жаль времени на обе поездки.",
+      "source_url": "https://yandex.com/maps/org/evo_ofis_prodazh/119861194940/reviews/",
+      "id": "bd968cda-1bc8-466c-9eb3-e1eb8ecc79a9",
+      "dignity": null,
+      "stars": 1,
+      "author": "Константин",
+      "object": {
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/reutov-go/reutov/evo/",
+        "iblock_code": "new_buildings",
+        "element_id": null,
+        "name": "EVO (Эво)"
+      },
+      "fault": null
+    }
+  ],
+  "publish_at": "2026-12-21T21:44:00+03:00",
+  "schema_version": 1
+}

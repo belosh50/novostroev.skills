@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "text": "В офисе мы сравнили несколько вариантов двушек. У классических планировок кухни показались нам маловаты. Больше понравился евровариант с двумя санузлами и отдельными спальнями. Кухня-гостиная там настолько просторная, что при желании, как мне кажется, можно было бы выделить ещё одну комнату.",
+      "source_url": "https://zhk-rakurs-k-1-i.cian.ru/otzyvy/",
+      "id": "6c561fd3-3f9a-431c-8d26-4ebe9174f7a0",
+      "dignity": null,
+      "stars": 4,
+      "author": "Кристина",
+      "object": {
+        "url": "https://novostroev.ru/novostroyki/moskva/szao/shchukino/rakurs-rakurs/",
+        "iblock_code": "new_buildings",
+        "element_id": null,
+        "name": "Ракурс"
+      },
+      "fault": null
+    }
+  ],
+  "publish_at": "2026-12-21T19:59:00+03:00",
+  "schema_version": 1
+}

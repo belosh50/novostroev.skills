@@ -1,0 +1,21 @@
+{
+  "reviews": [
+    {
+      "text": "Мы хотели разъехаться с родителями и в итоге взяли здесь студию по семейной ипотеке. Условия для нас получились выгодными. Я специально смотрела, предусмотрены ли в подъезде место для колясок и консьерж. Здесь нашла и то и другое. Ещё удобно, что до школы, садика и фитнес-клуба можно дойти пешком.",
+      "source_url": "https://www.novostroy-m.ru/baza/arhitekturnyy_proekt_zapadnaya_ivanteevka/otzyvy",
+      "id": "f0f0734d-3380-4603-b171-8e87915b5154",
+      "dignity": null,
+      "stars": 5,
+      "author": "Карина",
+      "object": {
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/ivanteevka-go/zapadnaya-ivanteevka/",
+        "iblock_code": "new_buildings",
+        "element_id": null,
+        "name": "Западная Ивантеевка"
+      },
+      "fault": null
+    }
+  ],
+  "publish_at": "2026-12-21T11:34:00+03:00",
+  "schema_version": 1
+}
