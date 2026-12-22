@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "publish_at": "2026-12-22T13:33:00+03:00",
+  "reviews": [
+    {
+      "id": "c7ca0902-5bc7-4111-b9f3-8b54c6e895cc",
+      "dignity": null,
+      "source_url": "https://www.novostroy-m.ru/baza/arhitekturnyy_proekt_novaya_ivanteevka/otzyvy",
+      "object": {
+        "element_id": null,
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/ivanteevka-go/ivanteevka/novaya-ivanteevka/",
+        "name": "Новая Ивантеевка",
+        "iblock_code": "new_buildings"
+      },
+      "stars": 4,
+      "fault": null,
+      "author": "Вероника",
+      "text": "В январе 2025 года я сравнивала планировки. В однушках мне понравились просторные спальни с панорамными окнами. В двушках и трёшках обратила внимание на варианты с окнами на две стороны, гардеробными при спальнях и двумя санузлами. Удобно, что для стирки предусмотрено отдельное место. Рассчитывала, что с предчистовой отделкой будет проще закончить ремонт, а к сдаче цены заметно вырастут."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "publish_at": "2026-12-22T11:42:00+03:00",
+  "reviews": [
+    {
+      "id": "52c27dc6-2c9c-4470-a873-05a3ef78791a",
+      "dignity": null,
+      "source_url": "https://yandex.com/maps/org/zapadnaya_ivanteyevka/131035220641/reviews/",
+      "object": {
+        "element_id": null,
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/ivanteevka-go/zapadnaya-ivanteevka/",
+        "name": "Западная Ивантеевка",
+        "iblock_code": "new_buildings"
+      },
+      "stars": 2,
+      "fault": null,
+      "author": "Андрей",
+      "text": "В сентябре 2024 года я хотел купить машино-место в «Западной Ивантеевке». Мне отказали, объяснив, что места в первую очередь предназначены для жильцов комплекса. Меня задело, что на сайте я такой оговорки не нашёл и узнал об этом только при обращении."
+    }
+  ]
+}

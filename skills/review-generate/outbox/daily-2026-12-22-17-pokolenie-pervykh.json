@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "publish_at": "2026-12-22T18:55:00+03:00",
+  "reviews": [
+    {
+      "id": "d9100614-ca86-406e-8962-c831d7be0c2d",
+      "dignity": null,
+      "source_url": "https://yandex.ru/maps/org/pokoleniye_pervykh/168754493806/reviews/",
+      "object": {
+        "element_id": null,
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/korolyev-go/korolyev/pokolenie-pervykh/",
+        "name": "Поколение Первых",
+        "iblock_code": "new_buildings"
+      },
+      "stars": 2,
+      "fault": null,
+      "author": "Маша",
+      "text": "Когда я смотрела проект в июне 2025 года, меня смутило, сколько площади в квартирах уходит на коридоры. При этом место у входа, где остаётся уличная грязь, на планах толком не отделено. Парковочных мест я насчитала меньше, чем квартир, и опасаюсь, что машины будут оставлять в соседних дворах. Дополнительный въезд в Королёв тогда только обсуждали, и маршрут через Лосиный Остров тоже вызывал у меня вопросы."
+    }
+  ]
+}

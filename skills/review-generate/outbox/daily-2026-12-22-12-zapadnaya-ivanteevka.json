@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "publish_at": "2026-12-22T12:39:00+03:00",
+  "reviews": [
+    {
+      "id": "5756b6d5-0856-4d3d-bd6c-9c9365cc68b6",
+      "dignity": null,
+      "source_url": "https://www.novostroy-m.ru/baza/arhitekturnyy_proekt_zapadnaya_ivanteevka/otzyvy",
+      "object": {
+        "element_id": null,
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/ivanteevka-go/zapadnaya-ivanteevka/",
+        "name": "Западная Ивантеевка",
+        "iblock_code": "new_buildings"
+      },
+      "stars": 4,
+      "fault": null,
+      "author": "Макар",
+      "text": "В июне 2024 года я уточнял, получится ли купить здесь квартиру без первоначального взноса. Такой вариант мне не предложили. К тому времени я уже кое-что накопил, а обычную ипотеку банк одобрил. Сам комплекс мне понравился и по расположению, и по тому, как спланированы квартиры."
+    }
+  ]
+}

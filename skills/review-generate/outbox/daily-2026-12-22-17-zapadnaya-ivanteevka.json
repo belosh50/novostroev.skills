@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "publish_at": "2026-12-22T19:58:00+03:00",
+  "reviews": [
+    {
+      "id": "fd13feea-15a6-4673-9207-24dc08e24428",
+      "dignity": null,
+      "source_url": "https://yandex.com/maps/org/zapadnaya_ivanteyevka/131035220641/reviews/",
+      "object": {
+        "element_id": null,
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/ivanteevka-go/zapadnaya-ivanteevka/",
+        "name": "Западная Ивантеевка",
+        "iblock_code": "new_buildings"
+      },
+      "stars": 2,
+      "fault": null,
+      "author": "Дмитрий",
+      "text": "Когда я смотрел цены в сентябре 2024 года, за полноценную трёшку просили 11,7 млн рублей. Для меня это дорого, особенно если учесть, что чистовую отделку пришлось бы оплачивать отдельно. Тогда уже можно было сравнить с «Публицистом» от «Догмы». При таком бюджете я бы лучше присмотрелся к Москве или к строительству своего дома."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "publish_at": "2026-12-22T09:51:00+03:00",
+  "reviews": [
+    {
+      "id": "6c3d77d5-d589-4115-9882-ffb5136f5c86",
+      "dignity": null,
+      "source_url": "https://yandex.ru/maps/org/novaya_ivanteyevka/3283902898/reviews/",
+      "object": {
+        "element_id": null,
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/ivanteevka-go/ivanteevka/novaya-ivanteevka/",
+        "name": "Новая Ивантеевка",
+        "iblock_code": "new_buildings"
+      },
+      "stars": 5,
+      "fault": null,
+      "author": "Галина",
+      "text": "К ноябрю 2025 года мы уже купили здесь квартиру по устраивавшей нас цене. Дорогу до «Медведково» проверяли в субботу около двух часов дня, на машине вышло примерно полчаса. Мне понравилось, что квартиру обещали передать с предчистовой отделкой. Рассчитываю и на то, что со временем в районе появятся заявленные школы, садики, поликлиника и досуговый центр."
+    }
+  ]
+}

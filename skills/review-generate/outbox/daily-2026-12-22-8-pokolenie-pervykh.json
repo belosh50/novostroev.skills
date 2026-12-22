@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "publish_at": "2026-12-22T08:23:00+03:00",
+  "reviews": [
+    {
+      "id": "5ae919c0-142d-4ee6-9ea9-fd10cac198e2",
+      "dignity": null,
+      "source_url": "https://yandex.ru/maps/org/pokoleniye_pervykh/168754493806/reviews/",
+      "object": {
+        "element_id": null,
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/korolyev-go/korolyev/pokolenie-pervykh/",
+        "name": "Поколение Первых",
+        "iblock_code": "new_buildings"
+      },
+      "stars": 2,
+      "fault": null,
+      "author": "Ирина",
+      "text": "В декабре 2025 года мы пришли в офис, чтобы подробно расспросить о проекте. Вместо этого нам в основном показывали, как искать информацию на сайте. По школам и детским садам ясности у меня так и не появилось. Макета в офисе я не увидела, а материалы прислали в мессенджер, причём многие параметры были указаны только диапазонами. По тем планировкам, которые мы посмотрели, квартиры показались мне тесными, а распределение площади неудачным."
+    }
+  ]
+}

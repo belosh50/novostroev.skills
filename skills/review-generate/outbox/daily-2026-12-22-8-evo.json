@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "publish_at": "2026-12-22T10:15:00+03:00",
+  "reviews": [
+    {
+      "id": "df25a390-c3f4-4dff-b34c-10333a7e3898",
+      "dignity": null,
+      "source_url": "https://yandex.ru/maps/org/evo/77151566477/reviews/",
+      "object": {
+        "element_id": null,
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/reutov-go/reutov/evo/",
+        "name": "EVO (Эво)",
+        "iblock_code": "new_buildings"
+      },
+      "stars": 5,
+      "fault": null,
+      "author": "Федор",
+      "text": "В ноябре 2025 года мы уже купили двушку во втором корпусе, по условиям покупки ремонт достался в подарок. Очень понравилась планировка. Переезда ждал ещё и потому, что из Балашихи у меня каждый день уходил час на дорогу до метро. Тогда хотел понять, можно ли следить за отделкой и по ходу работ попросить перенести розетку или добавить ещё одну."
+    }
+  ]
+}

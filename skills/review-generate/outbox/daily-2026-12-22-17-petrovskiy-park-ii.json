@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "publish_at": "2026-12-22T21:38:00+03:00",
+  "reviews": [
+    {
+      "id": "201a9047-a936-4c29-ae6e-b2dc3177dba4",
+      "dignity": null,
+      "source_url": "https://yandex.kz/maps/org/petrovskiy_park_ii/233149887608/reviews/",
+      "object": {
+        "element_id": null,
+        "url": "https://novostroev.ru/novostroyki/moskva/sao/savyelovskiy/petrovskiy-park-ii/",
+        "name": "Петровский парк II",
+        "iblock_code": "new_buildings"
+      },
+      "stars": 4,
+      "fault": null,
+      "author": "Мария",
+      "text": "В январе 2025 года я приехала посмотреть район, потому что после работы хочется возвращаться в тихое место. Рядом с домом мне было спокойно, крупные шумные дороги в стороне. Вокруг я не увидела высоких башен, поэтому рассчитывала на открытый вид из окон. За обычными покупками тоже можно было ходить пешком."
+    }
+  ]
+}

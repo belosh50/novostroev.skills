@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "publish_at": "2026-12-22T17:58:00+03:00",
+  "reviews": [
+    {
+      "id": "10214222-9b0d-4690-b065-1757e7f20d25",
+      "dignity": null,
+      "source_url": "https://yandex.ru/maps/org/novaya_ivanteyevka/3283902898/reviews/",
+      "object": {
+        "element_id": null,
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/ivanteevka-go/ivanteevka/novaya-ivanteevka/",
+        "name": "Новая Ивантеевка",
+        "iblock_code": "new_buildings"
+      },
+      "stars": 4,
+      "fault": null,
+      "author": "Юлия",
+      "text": "По моим прикидкам, пешком до станции «Зелёный Бор» отсюда минут 15–20. Мне нравится и близость леса, и то, что рядом выезд на Ярославское шоссе. Когда сравнивала проект с соседним комплексом «Догмы», этот понравился больше, в том числе из-за квартир с отделкой. На 13 домов заявляли три детских сада, две школы и спортивный комплекс с бассейном. Хотелось бы увидеть всё это в готовом виде."
+    }
+  ]
+}

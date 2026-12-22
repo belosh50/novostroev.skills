@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "publish_at": "2026-12-22T08:59:00+03:00",
+  "reviews": [
+    {
+      "id": "56ad1da0-5b61-4dcc-8dc4-02aab84598b0",
+      "dignity": null,
+      "source_url": "https://yandex.kz/maps/org/petrovskiy_park_ii/233149887608/reviews/",
+      "object": {
+        "element_id": null,
+        "url": "https://novostroev.ru/novostroyki/moskva/sao/savyelovskiy/petrovskiy-park-ii/",
+        "name": "Петровский парк II",
+        "iblock_code": "new_buildings"
+      },
+      "stars": 2,
+      "fault": null,
+      "author": "Анна",
+      "text": "В августе 2025 года мы приехали посмотреть квартиры. Я рассчитывала на приятный вид в закрытый двор, а из части окон было видно старое здание прямо во дворе. С другой стороны стояли дома под реновацию. За варианты, где такого вида не было, нам называли цену в 60 миллионов рублей. Для меня это слишком дорого."
+    }
+  ]
+}

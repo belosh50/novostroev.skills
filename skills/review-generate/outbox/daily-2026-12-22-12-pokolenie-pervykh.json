@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "publish_at": "2026-12-22T14:10:00+03:00",
+  "reviews": [
+    {
+      "id": "0f46a7fe-acbd-476b-a86e-ebf1049b4cba",
+      "dignity": null,
+      "source_url": "https://yandex.ru/maps/org/pokoleniye_pervykh/168754493806/reviews/",
+      "object": {
+        "element_id": null,
+        "url": "https://novostroev.ru/novostroyki/moskovskaya-oblast/korolyev-go/korolyev/pokolenie-pervykh/",
+        "name": "Поколение Первых",
+        "iblock_code": "new_buildings"
+      },
+      "stars": 5,
+      "fault": null,
+      "author": "Анастасия",
+      "text": "Мы с мужем долго выбирали жильё бизнес-класса и летом 2025 года съездили посмотреть район. Мне понравилось, что за повседневными делами можно ходить пешком, а рядом есть парк для семейных прогулок. В самом проекте для нас особенно важен закрытый двор без машин с видеонаблюдением. С таким двором мне было бы спокойнее отпускать ребёнка гулять самостоятельно. Среди планировок мы нашли подходящую для нашей семьи."
+    }
+  ]
+}

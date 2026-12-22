@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "publish_at": "2026-12-22T11:12:00+03:00",
+  "reviews": [
+    {
+      "id": "bee206c3-0e0a-4fd3-842d-b858d2064f16",
+      "dignity": null,
+      "source_url": "https://www.novostroy-m.ru/baza/arhitekturnyy_proekt_rakurs_rakurs/otzyvy",
+      "object": {
+        "element_id": null,
+        "url": "https://novostroev.ru/novostroyki/moskva/szao/shchukino/rakurs-rakurs/",
+        "name": "Ракурс",
+        "iblock_code": "new_buildings"
+      },
+      "stars": 5,
+      "fault": null,
+      "author": "Саша",
+      "text": "Мы собирались купить квартиру в «Ракурсе» чуть позже, когда накопим недостающую сумму. Потом увидели в телеграм-канале застройщика предложение со скидкой 25% до конца ноября. Пересчитали бюджет и поняли, что с этой скидкой уже можем оплатить квартиру целиком. В итоге решили брать сразу."
+    }
+  ]
+}

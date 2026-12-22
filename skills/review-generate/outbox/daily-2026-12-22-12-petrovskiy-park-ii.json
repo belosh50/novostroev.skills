@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "publish_at": "2026-12-22T16:25:00+03:00",
+  "reviews": [
+    {
+      "id": "e9d494ab-e37b-4bba-ae21-44f56d864375",
+      "dignity": null,
+      "source_url": "https://yandex.kz/maps/org/petrovskiy_park_ii/233149887608/reviews/",
+      "object": {
+        "element_id": null,
+        "url": "https://novostroev.ru/novostroyki/moskva/sao/savyelovskiy/petrovskiy-park-ii/",
+        "name": "Петровский парк II",
+        "iblock_code": "new_buildings"
+      },
+      "stars": 4,
+      "fault": null,
+      "author": "Ludmila",
+      "text": "Когда мы купили квартиру, мне особенно нравилось, что всё нужное есть рядом и недалеко Тимирязевский парк. В июле 2025 года оставался вопрос, что появится на месте трёх пятиэтажек. Я надеялась, что там откроют магазин. Ещё очень хотелось, чтобы с управляющей компанией и соседями повезло."
+    }
+  ]
+}
